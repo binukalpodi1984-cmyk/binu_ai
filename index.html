@@ -1,0 +1,152 @@
+<!-- Tells the browser this is an HTML5 document -->
+<!DOCTYPE html>
+
+<!-- The root of the whole page; lang="en" means the content is in English -->
+<html lang="en">
+
+<!-- HEAD: Information ABOUT the page (not visible on the page itself) -->
+<head>
+  <!-- Character set so letters and symbols display correctly -->
+  <meta charset="UTF-8">
+
+  <!-- Makes the page look good on phones and tablets -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Short summary for search engines (Google, etc.) -->
+  <meta name="description" content="Jordan Rivera — UX designer with 5 years of experience crafting thoughtful digital experiences.">
+
+  <!-- Text shown in the browser tab -->
+  <title>Jordan Rivera | UX Designer</title>
+
+  <!-- Links to the stylesheet file that controls colors, fonts, and layout -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<!-- BODY: Everything visitors actually SEE on the page -->
+<body>
+
+  <!-- HEADER: Sticky navigation bar -->
+  <header class="site-header">
+    <nav class="nav" aria-label="Main navigation">
+      <a href="index.html" class="logo">Jordan Rivera</a>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+      </button>
+      <ul class="nav-list" id="nav-menu">
+        <li><a href="index.html" class="nav-link active" aria-current="page">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="projects.html" class="nav-link">Projects</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO: Full-screen welcome below the nav -->
+  <section class="hero" id="home">
+    <div class="hero-inner">
+      <h1 class="hero-title">
+        Hi, I'm Jordan Rivera<br>
+        <span class="hero-role">UX Designer</span>
+      </h1>
+      <p class="hero-subtitle">
+        I design digital experiences that people actually enjoy using.
+      </p>
+      <a href="projects.html" class="btn btn-hero">See My Work</a>
+    </div>
+  </section>
+
+  <!-- SKILLS: Expertise cards below the hero -->
+  <section class="skills" id="skills">
+    <div class="skills-inner">
+      <h2>Skills</h2>
+      <p class="section-lead">The tools and methods I use to shape thoughtful products.</p>
+      <ul class="skills-grid">
+        <li class="skill-card">
+          <span class="skill-icon" aria-hidden="true">🔍</span>
+          <h3>User Research</h3>
+          <p>Understanding user needs through interviews, surveys, and observation to guide every design decision.</p>
+        </li>
+        <li class="skill-card">
+          <span class="skill-icon" aria-hidden="true">📐</span>
+          <h3>Wireframing</h3>
+          <p>Mapping out structure and flow with low-fidelity layouts before adding visual detail.</p>
+        </li>
+        <li class="skill-card">
+          <span class="skill-icon" aria-hidden="true">⚡</span>
+          <h3>Prototyping</h3>
+          <p>Building interactive mockups to test ideas quickly and gather feedback early in the process.</p>
+        </li>
+        <li class="skill-card">
+          <span class="skill-icon" aria-hidden="true">🎨</span>
+          <h3>Figma</h3>
+          <p>Designing and collaborating on interfaces in a shared, cloud-based tool with teams and stakeholders.</p>
+        </li>
+        <li class="skill-card">
+          <span class="skill-icon" aria-hidden="true">🧪</span>
+          <h3>Usability Testing</h3>
+          <p>Watching real users complete tasks to uncover friction points and validate design improvements.</p>
+        </li>
+        <li class="skill-card">
+          <span class="skill-icon" aria-hidden="true">✨</span>
+          <h3>Visual Design</h3>
+          <p>Crafting typography, color, and layout that bring clarity, consistency, and brand personality to products.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- MAIN: The primary content of the page (one per page) -->
+  <main>
+
+    <section class="section section-preview">
+      <h2>About</h2>
+      <p>
+        Jordan is a UX designer with 5 years of experience across research,
+        interaction design, and prototyping—focused on accessibility and
+        measurable outcomes.
+      </p>
+      <a href="about.html" class="btn btn-primary">Learn more about me</a>
+    </section>
+
+    <section class="section section-preview">
+      <h2>Projects</h2>
+      <p class="section-lead">Explore case studies in banking, health, SaaS, and mobile UX.</p>
+      <a href="projects.html" class="btn btn-primary">View all projects</a>
+    </section>
+
+    <section class="section section-preview">
+      <h2>Contact</h2>
+      <p class="section-lead">Interested in working together? I'd love to hear from you.</p>
+      <a href="contact.html" class="btn btn-primary">Get in touch</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <p class="footer-name">Jordan Rivera</p>
+        <p class="footer-tagline">Designing digital experiences people enjoy using.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <ul class="footer-nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="footer-social">
+        <a href="https://www.linkedin.com/in/jordanrivera" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://dribbble.com/jordanrivera" target="_blank" rel="noopener noreferrer">Dribbble</a>
+        <a href="https://github.com/jordanrivera" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+      <p class="footer-copy">&copy; <span id="year"></span> Jordan Rivera. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Links to the JavaScript file (runs after the page loads) -->
+  <script src="js/script.js"></script>
+</body>
+</html>
